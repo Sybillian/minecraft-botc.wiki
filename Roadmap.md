@@ -8,7 +8,7 @@ The following is the order of explicitly planned changes and additions to the pa
 ## 1.6.1
 * All remaining unlocalized text changed to translatable strings
 * Manual player seating
-* Generic Traveller functionality - this will likely not include Thief, Bureaucrat, and Matron.
+* Generic Traveller functionality - this will likely not include Thief, Beggar, Bureaucrat, and Matron.
 * Hand raising system
 
 ## 1.6.2
