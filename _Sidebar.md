@@ -1,5 +1,5 @@
   * [Home](https://github.com/Sybillian/minecraft-botc/wiki)
-  * Special Abilities
+  * **Special Abilities**
     * [Banshee](https://github.com/Sybillian/minecraft-botc/wiki/Banshee)
     * [Organ Grinder](https://github.com/Sybillian/minecraft-botc/wiki/Organ-Grinder)
     * [Wraith](https://github.com/Sybillian/minecraft-botc/wiki/Wraith)
