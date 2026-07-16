@@ -13,7 +13,6 @@ Now that you've got Fabric installed, you can move on to the pack itself. Get th
 - datapacks
 - mods
 - resources
-- saves
 - scripts
 - world
 ```
