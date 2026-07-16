@@ -21,3 +21,6 @@ Now that you've got Fabric installed, you can move on to the pack itself. Get th
 In addition to the regular setup, you'll need to set up the SimpleVoiceChat mod on your server. The mod is already installed, just needs a bit of configuration. Thankfully, the SVC developer has already made a guide on how to do that, whether you're self-hosting or using a server provider, which you can find [on their website](https://modrepo.de/minecraft/voicechat/wiki/server_setup)!
 
 ## Common Issues
+
+## Next Steps
+Congratulations, you are now ready to play Blood on the Clocktower! Head to this page (WIP) to start learning how to Storytell a game with the pack, or check out [the rules](https://www.web3us.com/sites/default/files/Rulebook.pdf) to learn how to run the game itself.
