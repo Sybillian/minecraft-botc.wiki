@@ -35,3 +35,6 @@ The following is the order of explicitly planned changes and additions to the pa
 
 ## 1.7.1
 * Night cards system for Storytellers to communicate with players without speaking to them.
+
+# 1.8.0
+* Support for the creation of custom maps
