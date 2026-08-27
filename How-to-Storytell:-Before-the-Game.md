@@ -3,7 +3,7 @@
 ## Assigning Storytellers
 First things first; you have to actually designate yourself as a Storyteller! In order to do this, an opped player needs to do `/storyteller add <player name>` in the chat. If nobody is opped, have your server admin do `/op <player name>` in the server console. You don't need to be opped to be a Storyteller, but you do in order to change who is and isn't one. Opped players can also assign players as spectators using `/spectator <add/remove> <player>` in the chat to prevent them from being given a seat and a character when the game starts.
 
-## The Bag
+## Setting Up the Game
 In order to set up a game, you first need to decide which script you're going to play. To do this, use the <img width="16" height="16" alt="image" src="https://raw.githubusercontent.com/Sybillian/minecraft-botc/refs/heads/main/resources/resourcepack/required/Blood%20on%20the%20Clocktower/assets/ct/textures/item/ct_bag.png?raw=true" /> **Setup Bag** item that appeared in your hotbar when you became a Storyteller. This will open a menu where you can decide which characters are in play, but first you're going to click Change Script. From this menu you can select one of the "Base 3" sets included with the game, paste a custom script in the black text box, or select a custom script .json from your computer. Click Back after you're done here.
 
 Now you can start selecting characters! The Player Count slider in the bottom left is by default set to the number of players on your server, but you can move it to view the character distribution at any given player count. This doesn't account for setup-modifying characters like the Baron, but if you do select such a character, a notice will appear in the bottom right of your screen reminding you to do so.
