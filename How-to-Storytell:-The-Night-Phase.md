@@ -1,4 +1,5 @@
-## _Note: These instructions are only accurate to upcoming version 1.6.0._
+> [!CAUTION]
+> ### These instructions are only accurate to <ins>upcoming</ins> version 1.6.0.
 
 A game of Clocktower is split into a day phase, in which your players can run around and interact in private, and a night phase, during which they'll be interacting primarily with you, the Storyteller. This page will teach you how to run the night from a mechanical perspective.
 
