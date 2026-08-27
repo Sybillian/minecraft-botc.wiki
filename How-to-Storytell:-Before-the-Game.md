@@ -11,6 +11,6 @@ Now you can start selecting characters! The Player Count slider in the bottom le
 By default, all character icons are greyed out, which indicates that they are not selected. You can hover over the character icons to see what they are and do, and left click on them to select them. Once you've selected an appropriate number of characters for your player count, click Use this Bag to put them into the game. Exit the bag menu with ESC, open your chat with T, and click "Start Night 1" in the top right of your screen to hand out tokens to your players!
 
 > [!NOTE]
-> If Village Idiot or Legion are selected, they will automatically be assigned to as many players as possible. For example, in a 15-player game, if you select 13 tokens including Village Idiot, three players will get a Village Idiot token. **These two characters are not compatible as of v1.6.0.**
+> If Village Idiot or Legion are selected, they will automatically be assigned to as many players as possible. For example, in a 15-player game, if you select 13 tokens including Village Idiot, three players will get a Village Idiot token. **These two characters are not compatible with one another as of v1.6.0.**
 
 Once you've started the first night, take a peek at your Grimoire and confirmed that everyone's got a token in there. If so, you're good to proceed to [How to Storytell: The Night Phase](https://github.com/Sybillian/minecraft-botc/wiki/How-to-Storytell:-The-Night-Phase)! Your players will be told what character they drew as soon as they enter their house.
