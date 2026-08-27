@@ -1,0 +1,4 @@
+- adding reminder tokens
+- visiting players
+ - using night order
+- ending night and announcing deaths
