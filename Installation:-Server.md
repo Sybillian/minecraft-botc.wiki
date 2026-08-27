@@ -1,4 +1,4 @@
-# Note: This guide is about installing the upcoming 1.6.0 version of the modpack. For the released 1.5.4 version, please see README.md
+# Note: This guide is about installing the <ins>upcoming</ins> 1.6.0 version of the modpack. For the released 1.5.4 version, please see README.md
 
 In order to play with this modpack, someone in your group will need to set up a server and add the modpack to it. This process has a small amount of additional work compared to a basic pack, but this page will walk you through the process. **This assumes that you have already set up a regular Minecraft server**.
 
