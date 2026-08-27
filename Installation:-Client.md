@@ -13,4 +13,5 @@ By default, you will be using Minecraft-style pixel art icons for every characte
 ## Joining a Game
 On the main menu once you've launched Blood on the Clocktower, click Play Game to open the multiplayer server list. From there, click Add Server. To join a Minecraft server, you need an IP address, so ask your Storyteller for it and paste it into the Server Address field. The Server Name is for your own reference and can be whatever you want. Click Done, and the server will now be permanently listed on your multiplayer screen to join whenever you like!
 
-If you want to play and don't have an established group, or just want to meet new people, feel free to [join our Discord](https://discord.gg/VhZYAR8TjY)! We run games for all skill levels using this modpack several times a week, and everyone there is very welcoming to new players. Hope to see you there!
+> [!NOTE]
+> If you want to play and don't have an established group, or just want to meet new people, feel free to [join our Discord](https://discord.gg/VhZYAR8TjY)! We run games for all skill levels using this modpack several times a week, and everyone there is very welcoming to new players. Hope to see you there!
