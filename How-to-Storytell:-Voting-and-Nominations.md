@@ -1,4 +1,5 @@
-## _Note: These instructions are only accurate to upcoming version 1.6.0._
+> [!WARNING]
+> **On versions prior to v1.6.0, nominate and execute players from the Grimoire.**
 
 ## Nominations
 When a player makes a nomination, you can visually facilitate it with the pack. Press C or navigate to the Quick Actions menu and click Nominate to open a radial menu with all players in the game. Click the player who is nominating, then the player that is being nominated, and it will be announced and displayed for everyone to see.
