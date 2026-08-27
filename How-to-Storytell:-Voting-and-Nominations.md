@@ -1,0 +1,5 @@
+- quick actions menu / press C
+- select nominator and nominee
+- use item
+- mark/remove mark
+- execute, kill
