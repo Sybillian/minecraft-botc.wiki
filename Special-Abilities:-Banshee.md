@@ -1,5 +1,5 @@
 > [!WARNING]
-> This feature not yet implemented, and is <ins>upcoming</ins> in version 1.6.0.
+> **This feature is not yet implemented, and is <ins>upcoming</ins> in version 1.6.0.**
 
 When a dead player has the Banshee ability enabled, they are able to nominate and vote twice without using a vote token. Storytellers can grant and revoke this ability from the Quick Actions menu; players are not informed of this. There is also a button in the Quick Actions menu to announce that a Banshee has died.
 
