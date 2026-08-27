@@ -1,4 +1,5 @@
-## _Note: These instructions are only accurate to upcoming version 1.6.0._
+> [!CAUTION]
+> ### These instructions are only accurate to upcoming version 1.6.0.
 
 ## Assigning Storytellers
 First things first; you have to actually designate yourself as a Storyteller! In order to do this, an opped player needs to do `/storyteller add <player name>` in the chat. If nobody is opped, have your server admin do `/op <player name>` in the server console. You don't need to be opped to be a Storyteller, but you do in order to change who is and isn't one. Opped players can also assign players as spectators using `/spectator <add/remove> <player>` in the chat to prevent them from being given a seat and a character when the game starts.
