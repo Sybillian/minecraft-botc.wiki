@@ -4,7 +4,7 @@
  * [<img width="18" height="18" alt="image" src="https://github.com/Sybillian/minecraft-botc/blob/main/resources/resourcepack/required/Blood%20on%20the%20Clocktower/assets/ct/textures/item/exclamation_yellow.png?raw=true"/> Client](https://github.com/Sybillian/minecraft-botc/wiki/Installation:-Client)
  * [<img width="18" height="18" alt="image" src="https://github.com/Sybillian/minecraft-botc/blob/main/resources/resourcepack/required/Blood%20on%20the%20Clocktower/assets/ct/textures/item/exclamation_red.png?raw=true"/> Server](https://github.com/Sybillian/minecraft-botc/wiki/Installation:-Server)
 ### **How to Storytell**
- * Before the Game
+ * [<img width="18" height="18" alt="image" src="https://raw.githubusercontent.com/Sybillian/minecraft-botc/refs/heads/main/resources/resourcepack/required/Blood%20on%20the%20Clocktower/assets/ct/textures/item/ct_bag.png?raw=true" /> Before the Game](https://github.com/Sybillian/minecraft-botc/wiki/How-to-Storytell:-Before-the-Game)
  * The Night Phase
  * Voting and Nominations
 ### **Special Abilities**
