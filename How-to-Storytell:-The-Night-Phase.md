@@ -17,9 +17,6 @@ In order to wake players and give them information, you will need to physically 
 
 Players (and Storytellers) are able to join a Night Chat to speak to each other during the night phase. They will need to leave this chat in order to speak to you. You cannot force them to leave the chat, but can see if they have by clicking V to open the Simple Voice Chat menu and then clicking Groups to see if they're in the house voice chat with you.
 
-> [!WARNING]
-> There is no Quick Actions menu or Night Chat in versions prior to v1.6.0.
-
 ## Starting the Day
 Once you've done everything you need to do at night, you can press T to open the chat and then click Advance Phase just above your hotbar. This will kick everyone out of the Night Chat, prompt them to return to town, and set the time to dawn. Announce any deaths or resurrections at night by clicking the very top of the relevant player's character token in your Grimoire, and then click Advance Phase again to start the day and set them loose!
 
