@@ -2,15 +2,6 @@ The following is the order of explicitly planned changes and additions to the pa
 
 ***
 
-# 1.6.0
-* Banshee functionality
-* Organ Grinder functionality
-* New Quick Actions menu for Storytellers
-* New Bag menu for Storytellers
-* Open nighttime voice chat
-* Text-based neighbor whispering
-* Significantly simpler server-side installation
-
 ## 1.6.1
 * All remaining unlocalized text changed to translatable strings
 * Manual player seating
