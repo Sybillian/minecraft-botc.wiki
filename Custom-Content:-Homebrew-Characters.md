@@ -51,5 +51,7 @@ Any new character must be specified in all five of these files. Each character m
 
 Do `/reload` in-game. If you've done all of this correctly, loading a script with the Physician on it will now cause the Physician to display on the script, and import our reminder tokens! You can test this by importing the following script, which should have the Physician as its only Townsfolk: `[{"id":"_meta","name":"Panem Et Circenses","author":"You!"},"physician_fall_of_rome","politician","fearmonger","lordoftyphon"]`
 
+You can download a datapack correctly set up with our changes here:
+
 ### Step 4: The Resource Pack
 You'll notice that your character's name, description, and icon aren't displaying correctly. That's because those things are handled by the resource pack, which we'll be creating now. The deal here is the same as with the datapack; we'll be creating our own to overlay instead of modifying the base one. You can download the sample pack here:
