@@ -2,7 +2,7 @@
 > This page is under construction and may not yet be accurate.
 
 > [!CAUTION]
-> This page describes making edits to the datapack. Updates to the project will likely overwrite changes you make!
+> This page describes making edits to the datapack. Future updates to the project may overwrite changes you make!
 
 As of right now, this project does not natively support homebrew characters (though it is a planned feature). However, it's not too difficult to manually add them; it just takes a bit of finessing. This page will walk you through that process as we add the Centurion from Fall of Rome to the pack.
 
