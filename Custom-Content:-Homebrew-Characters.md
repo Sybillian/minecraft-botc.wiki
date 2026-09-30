@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is under construction and may not yet be accurate.
+
 > [!CAUTION]
 > This page describes making edits to the datapack. Updates to the project will likely overwrite changes you make!
 
