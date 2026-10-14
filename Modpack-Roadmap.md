@@ -4,13 +4,14 @@ The following is the order of explicitly planned changes and additions to the pa
 
 ## 1.6.1
 * All remaining unlocalized text changed to translatable strings
+* Major optimizations for repetitive FancyMenu variables
 * Manual player seating
 * Generic Traveller functionality - this will likely not include Thief, Beggar, Bureaucrat, and Matron.
-* Hand raising system
+* Minor nicing up of several UIs.
 
 ## 1.6.2
+* Hand raising system
 * Wraith functionality
-* Major optimizations for repetitive FancyMenu variables
 * In-game Grimoire sharing for Spy & Widow
 * Finish building the damn trees
 
