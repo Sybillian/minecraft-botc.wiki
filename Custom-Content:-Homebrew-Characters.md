@@ -6,6 +6,9 @@
 
 As of right now, this project does not natively support homebrew characters (though it is a planned feature). However, it's not too difficult to manually add them; it just takes a bit of finessing. This page will walk you through that process as we add the Centurion from Fall of Rome to the pack.
 
+> [!TIP]
+> MAAT's Buddy has made [an excellent tool](https://github.com/MAATsBuddy/Clocktower-in-Minecraft-role-adder) to automate this whole process. Most users will find it easier to use that instead!
+
 ### Step 1: Preparing your datapack
 While it is expected that modpack updates will make changes that may break any custom content you create, creating a separate datapack and overlaying it on top of the existing one can reduce the likelihood of that occurring. As such, we are going to create a datapack and operate within the `ct` namespace, which allows us to replace existing functions with our own without making any edits to the base pack.
 
