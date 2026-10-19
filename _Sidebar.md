@@ -13,3 +13,4 @@
  * [<img width="18" height="18" alt="image" src="https://github.com/Sybillian/minecraft-botc/blob/main/resources/resourcepack/required/Blood%20on%20the%20Clocktower/assets/ct/textures/role/wraith.png?raw=true" /> Wraith](https://github.com/Sybillian/minecraft-botc/wiki/Special-Abilities:-Wraith)
 ### **Custom Content**
  * [Map Edits](https://github.com/Sybillian/minecraft-botc/wiki/Custom-Content:-Map-Edits)
+ * [Homebrew Characters](https://github.com/Sybillian/minecraft-botc/wiki/Custom-Content:-Homebrew-Characters)
