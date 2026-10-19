@@ -1,5 +1,5 @@
 > [!CAUTION]
-> This page describes making edits to the world. Future updates to the project may overwrite changes you make!
+> This page describes making edits to the world. Future updates to the project **will** overwrite changes you make!
 
 Currently, making a wholly custom map is not supported. While it likely will be in the future, the amount of entity and region setup required to do so currently is beyond the scope of this wiki. However, you can easily make edits to the build!
 
