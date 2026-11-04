@@ -8,7 +8,6 @@ First off, you'll need to install the latest compatible version of Fabric. To ge
 Now that you've got Fabric installed, you can move on to the pack itself. Get the latest pack from [the Modrinth page](https://modrinth.com/modpack/blood-on-the-clocktower) and install it with your launcher of choice. Open your instance folder and copy the following folders into your server folder:
 ```
 - config
-- datapacks
 - mods
 - resources
 - scripts
