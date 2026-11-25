@@ -5,31 +5,27 @@ The following is the order of explicitly planned changes and additions to the pa
 ## 1.6.1
 * Bug fixes!
 
-## 1.6.2
+## 1.7
 * All remaining unlocalized text changed to translatable strings
 * Major optimizations for repetitive FancyMenu variables
 * Manual player seating
 * Generic Traveller functionality - this will likely not include Thief, Beggar, Bureaucrat, and Matron.
 * Minor nicing up of several UIs.
 
-## 1.6.3
+## 1.8
 * Hand raising system
 * Wraith functionality
 * In-game Grimoire sharing for Spy & Widow
-* Finish building the damn trees
+* Build additions
 
-## 1.6.4
+## 1.9
 * Roshambo rework
 * Pointing rework
 * Jinx screen implementation
 * God of Ug functionality
 * Remaining Travellers functionality
 
-# 1.7.0
-* Homebrew character support
-
-## 1.7.1
-* Night cards system for Storytellers to communicate with players without speaking to them.
-
-# 1.8.0
+## The distant future...
 * Support for the creation of custom maps
+* Homebrew character support
+* Night cards system for Storytellers to communicate with players without speaking to them.
