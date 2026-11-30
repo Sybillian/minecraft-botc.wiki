@@ -6,14 +6,7 @@ In order to play with this modpack, someone in your group will need to set up a 
 ### Installing Fabric
 First off, you'll need to install the latest compatible version of Fabric. To get Fabric, you can [head over to their website](https://fabricmc.net/use/server/) and download the Server Launcher. Specifically, you'll want the latest version for Minecraft 1.21.11. Run that launcher once to create all the necessary files. The folder you've done this in is now your server folder.
 ### Installing Blood on the Clocktower
-Now that you've got Fabric installed, you can move on to the pack itself. Get the latest pack from [the Modrinth page](https://modrinth.com/modpack/blood-on-the-clocktower) and install it with your launcher of choice. Open your instance folder and copy the following folders into your server folder:
-```
-- config
-- mods
-- resources
-- scripts
-- world
-```
+Now that you've got Fabric installed, you can move on to the pack itself. Get the latest pack from [the Modrinth page](https://modrinth.com/modpack/blood-on-the-clocktower) and install it with your launcher of choice. Open your instance folder and copy all folders and files from the installed pack into your server folder.
 
 ## Configuring SimpleVoiceChat
 In addition to the regular setup, you'll need to set up the SimpleVoiceChat mod on your server. The mod is already installed, just needs a bit of configuration. Thankfully, the SVC developer has already made a guide on how to do that, whether you're self-hosting or using a server provider, which you can find [on their website](https://modrepo.de/minecraft/voicechat/wiki/server_setup)!
