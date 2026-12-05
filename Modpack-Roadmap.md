@@ -1,11 +1,6 @@
 > [!NOTE] 
 > The following is the order of explicitly planned changes and additions to the pack. It is not comprehensive - most updates will have lots of little things and bug fixes in addition to the listed items. **Things here may also get moved around!**
 
-## 1.6.1
-* Bug fixes!
-* Live MOTD updates according to game state.
-* On-screen visualizer for voice chats.
-
 ## 1.7
 * All remaining unlocalized text changed to translatable strings
 * Major optimizations for repetitive FancyMenu variables
