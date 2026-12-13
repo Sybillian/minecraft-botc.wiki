@@ -4,8 +4,10 @@
 ## 1.6.2
 * Pronouns that come with you across servers
 * Storyteller visit UI and sound
-* Nomination UI
+* Nomination & Voting UI
 * New Main Menu
+* New Grimoire UI
+* New script format with adaptive size based on character amount
 * Bug Fixes!
 
 ## 1.7
